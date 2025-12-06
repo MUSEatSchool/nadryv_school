@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Надрив</title>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "맑은 고딕", "Malgun Gothic", sans-serif;
+            background: #f5f7fb;
+            color: #333;
+        }
+        #wrap {
+            min-width: 1100px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1f3b1d, #5a7c3a);
+            border-bottom: 1px solid #dde3f3;
+        }
+        .head-inner {
+            width: 1100px;
+            margin: 0 auto;
+            padding: 18px 0 12px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .logo-area h1 {
+            font-family: "PT Serif", serif;
+            font-size: 32px;
+            color: #e0ebd7;
+        }
+        .logo-area p {
+            font-family: "PT Serif", serif;
+            font-size: 14px;
+            color: #f5faf1;
+            margin-top: 6px;
+        }
+        .logo-img {
+            width: 160px;
+            height: auto;
+        }
+        
+        .visual-wrap {
+            background: #fff;
+            color: #06080b;
+        }
+        .visual-inner {
+            width: 1100px;
+            margin: 0 auto;
+            padding: 0px 0 30px;
+        }
+        .visual-text p {
+            font-family: "PT Serif", serif;
+            line-height: 1.8;
+            font-size: 16px;
+            white-space: pre-line;
+        }
+
+        footer {
+            background: #1b2437;
+            color: #c7cce0;
+            padding: 18px 0 26px;
+            font-size: 12px;
+        }
+        .footer-inner {
+            width: 1100px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            #wrap {
+                min-width: 100%;
+            }
+
+            .head-inner{
+                width: 100%;
+                padding: 20px 16px 18px;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 10px;
+            }
+            
+            .visual-inner,
+            .footer-inner {
+                width: 100%;
+                padding: 0 18px;
+                box-sizing: border-box;
+            }
+
+            .logo-img {
+                width: 120px;
+                height: auto;
+            }
+            .logo-area h1 {
+                font-size: 24px;
+                line-height: 1.2;
+            }
+            .logo-area p {
+                font-size: 13px;
+                margin-top: 4px;
+            }
+
+            .visual-wrap {
+                padding: 24px 0 20px;
+            }
+            .visual-text p {
+                font-size: 16px;
+                line-height: 1.9;
+            }
+
+            footer {
+                padding: 20px 0 22px;
+                font-size: 12px;
+            }
+            .footer-inner {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="wrap">
+
+    <header>
+        <div class="head-inner">
+            <img class="logo-img" src="logo.png" alt="학교 로고">
+            <div class="logo-area">
+                <h1>школу-интернат Надрив</h1> <!-- 번역: 나드리브 기숙학교 (교명) -->
+                <p>Спина прямая, голова холодная, честь подобна жизни.</p>
+                <!-- 번역: 등은 곧게, 머리는 차갑게, 명예는 목숨과도 같이 (교훈) -->
+            </div>
+        </div>
+    </header>
+
+    <div class="visual-wrap">
+        <div class="visual-inner">
+            <div class="visual-text">
+                <p>
+                    Уважаемые новые ученики!
+                    
+                    Мы искренне поздравляем вас с поступлением в школу-интернат Надрив.
+                    
+                    За свою долгую историю и традиции, Надрив стремился к академической глубине и личностной зрелости, воспитывая бесчисленное множество талантливых людей.
+                    
+                    Теперь школа приложит все усилия, чтобы поддержать вас, чтобы вы тоже могли продолжить эту благородную традицию и стать лидерами будущего.
+                    
+                    Дорогие первокурсники, учёба здесь — это не просто накопление знаний.
+                    Только через поиск истины и самодисциплину вы сможете по-настоящему стать интеллектуалом. Этот путь, никогда не будет лёгким, но достижения, достигнутые в этом испытание, будут радовать вас.
+                    
+                    Стать членом Надрива — это не просто начало, а отправная точка для ещё большего прогресса. Мы просим вас стать великим человеком с моральными качествами и интеллектуальными способностями, продолжать свой академический путь с непоколебимой самоотдачей.
+                    
+                    Мы желаем вам светлого будущего, полного мудрости и достижений, и ещё раз поздравляем с поступлением в Надрив, самую престижную школу-интернат в России.
+                </p>
+            </div>
+        </div>
+    </div>            
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-info">
+                address : Россия Твери 342-89 школу-интернат Надрив<br>
+                FAX : 495–&#8203;1222–&#8203;0118<br>
+                Copyright ⓒ школу-интернат Надрив. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
